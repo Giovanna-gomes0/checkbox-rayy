@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança do SO - Checklist</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Verificação de Segurança do Sistema</h1>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+        <p id="progressText">0% concluído</p>
+
+        <div class="card-list">
+
+            <div class="card">
+                <label>
+                    <input type="checkbox" onchange="updateProgress()">
+                    Ativar autenticação em duas etapas (2FA)
+                </label>
+            </div>
+
+            <div class="card">
+                <label>
+                    <input type="checkbox" onchange="updateProgress()">
+                    Verificar integridade de arquivos críticos do sistema
+                </label>
+            </div>
+
+            <div class="card">
+                <label>
+                    <input type="checkbox" onchange="updateProgress()">
+                    Revisar logs de segurança periodicamente
+                </label>
+            </div>
+
+            <div class="card">
+                <label>
+                    <input type="checkbox" onchange="updateProgress()">
+                    Desinstalar programas desnecessários ou desconhecidos
+                </label>
+            </div>
+
+            <div class="card">
+                <label>
+                    <input type="checkbox" onchange="updateProgress()">
+                    Restringir portas e serviços expostos
+                </label>
+            </div>
+
+            <div class="card">
+                <label>
+                    <input type="checkbox" onchange="updateProgress()">
+                    Configurar criptografia de disco (BitLocker, LUKS, FileVault)
+                </label>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
